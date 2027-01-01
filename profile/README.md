@@ -1,33 +1,39 @@
-# wallpaper-themes · 动态壁纸与视觉作品组织
+# wallpaper-themes · 动态壁纸
 
-本组织统一归档个人收藏与制作的 **Wallpaper Engine 动态壁纸** 及相关在线交互预览站。
+[**打开预览站**](https://wallpaper-themes.github.io/) · [15 FPS](https://wallpaper-themes.github.io/?fps=15) · [30 FPS](https://wallpaper-themes.github.io/?fps=30) · [60 FPS](https://wallpaper-themes.github.io/?fps=60) · [120 FPS](https://wallpaper-themes.github.io/?fps=120) · [轻量特效](https://wallpaper-themes.github.io/?preset=light&fps=120)
 
-## 仓库结构说明
+选择作品可打开网页预览。需要安装时，可从工坊进入已发布的作品。版本号和源码指向[私有总库](https://github.com/wallpaper-themes/wallpaper-themes)，需要相应权限。工坊页面单独记录更新进度。
 
-| 仓库 | 可见性 | 用途说明 |
-| :--- | :---: | :--- |
-| [`wallpaper-themes/.github`](https://github.com/wallpaper-themes/.github) | 公开 | **组织主页导航**：展示组织架构与全部 11 款作品的快速入口 |
-| [`wallpaper-themes/wallpaper-themes`](https://github.com/wallpaper-themes/wallpaper-themes) | 私有 | **全作品归档总库**：`main` 主分支展示全部 11 款作品的画廊与内容概要，每款作品独立存放在各自子分支，成片与即用包托管于 Releases |
-| [`wallpaper-themes/wallpaper-themes.github.io`](https://github.com/wallpaper-themes/wallpaper-themes.github.io) | 公开 | **全部 11 款统一在线预览总站**（[立即打开](https://wallpaper-themes.github.io/)）：集中提供所有动态壁纸作品的网页在线互动预览 |
+## 2027 年 1 月更新
 
-> 整合说明：原先分散的 5 个独立公开子仓库已在统一收拢后归档为只读状态，不再维护或单独提供预览入口；所有在线预览均已统一迁移至 [`https://wallpaper-themes.github.io/`](https://wallpaper-themes.github.io/)。
+这里收录个人制作与收藏的 Wallpaper Engine 壁纸。点击作品名可看标准预览，点击「轻量」可看适合高分屏的简化效果。
 
----
+预览站增加帧率选择与「轻量特效」。星月夜可以在静帧上显示实时频谱。三主题只需解码当前时段的视频，伊蕾娜及两款 Kimi 可以单独播放原片。帧率上限控制实时特效。屏幕刷新率、宿主、画质档位和设备负载都会影响实际帧率。视频沿用原片帧率，静帧保留源图分辨率。
 
-## 收录作品导航
+[画质设置与测试说明](https://github.com/wallpaper-themes/wallpaper-themes.github.io#performance) · [公开预览源码](https://github.com/wallpaper-themes/wallpaper-themes.github.io) · [私有版本记录](https://github.com/wallpaper-themes/wallpaper-themes/releases)
 
-| 作品名称 | 人物与画面概要 | 快捷入口 |
-| :--- | :--- | :--- |
-| **《星月夜》** | 《崩坏：星穹铁道》「阿哈」拟人少女 · 黑白礼帽掌托新月 · 液态玻璃时钟月历与互动眨眼 | [🌐 在线预览](https://wallpaper-themes.github.io/starry-moonlit-night/) ｜ [总库分支](https://github.com/wallpaper-themes/wallpaper-themes/tree/starry-moonlit-night) ｜ [Steam 创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3866284223) |
-| **《暗黑童话诗集 · P1 横卷篇（巨鲸与雪夜）》** | 原创暗黑童话「鲸尾少女」· 十幕横卷式 4K 成片与无损图集（纯观赏与素材归档） | [🌐 在线预览](https://wallpaper-themes.github.io/dark-fairy-tale-p1/) ｜ [总库分支](https://github.com/wallpaper-themes/wallpaper-themes/tree/dark-fairy-tale-p1) |
-| **Carbon · Live2D动态壁纸** | 原创猫耳异瞳少女「Carbon」· 手托虹光六角棱镜与黎曼猜想公式（40 秒 1080p，未上传创意工坊） | [🌐 在线预览](https://wallpaper-themes.github.io/live2d-40s-1080p/) ｜ [总库分支](https://github.com/wallpaper-themes/wallpaper-themes/tree/live2d-40s-1080p) |
-| **【时变·三香】守岸人·春日野穹·白色艺术Miku** | 守岸人 / 春日野穹 / 初音未来三角色 24h 轮换 · 液态玻璃时间胶囊与竖向滑轨 | [🌐 在线预览](https://wallpaper-themes.github.io/tri-theme/index.html?webpreview=1) ｜ [总库分支](https://github.com/wallpaper-themes/wallpaper-themes/tree/wallpaper-tri-time-liquid-glass) ｜ [Steam 创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3866343147) |
-| **《白花十四行诗｜初音于五色光阴中静立》** | 初音未来静立纯白花海 · 五色光阴流转与 12h/24h 液态玻璃时间滑轨 | [🌐 在线预览](https://wallpaper-themes.github.io/miku-whiteart/) ｜ [总库分支](https://github.com/wallpaper-themes/wallpaper-themes/tree/wallpaper-miku-whiteart-time) ｜ [Steam 创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3866335627) |
-| **《灰烬礼拜堂｜天使在无人的教堂唱歌》** | 废墟教堂白翼天使少女 · 7 首内置圣歌、外部媒体联动、10 款频谱与振翅白鸽 | [🌐 在线预览](https://wallpaper-themes.github.io/chapel-of-ashes/) ｜ [总库分支](https://github.com/wallpaper-themes/wallpaper-themes/tree/chapel-of-ashes) ｜ [Steam 创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3866308972) |
-| **《月蚀圣堂｜哥伦比娅于星河深处轻揽银月》** | 《原神》哥伦比娅（少女）· 侧倚星河轻揽圆月、五形态切换、月蚀互动与行星公转 | [🌐 主题总览](https://wallpaper-themes.github.io/columbina-starlight-moonriver/preview.html) ｜ [✨ 全屏互动](https://wallpaper-themes.github.io/columbina-starlight-moonriver/) ｜ [总库分支](https://github.com/wallpaper-themes/wallpaper-themes/tree/columbina-starlight-moonriver) ｜ [Steam 创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3866319945) |
-| **《伊蕾娜 · 无言之屏》** | 《魔女之旅》灰之魔女伊蕾娜 · 五种动态天气、12 款音频条与 3 张无损静帧 | [🌐 在线预览](https://wallpaper-themes.github.io/elaina-starlight-petals/) ｜ [总库分支](https://github.com/wallpaper-themes/wallpaper-themes/tree/elaina-starlight-petals) ｜ [Steam 创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3866436071) |
-| **《Kimi · 乐之音 琴》** | 暗调录音室抱吉他少女 · 实时天文月相、VU 峰值频谱与黑胶棱镜环 | [🌐 在线预览](https://wallpaper-themes.github.io/kimi-yue-zhi-yin-qin/) ｜ [总库分支](https://github.com/wallpaper-themes/wallpaper-themes/tree/kimi-yue-zhi-yin-qin) ｜ [Steam 创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3864930230) |
-| **《Kimi · 月下钢琴曲丨月与棱镜》** | 月下星空钢琴与三棱镜彩虹 · 实时天文月相、谐波频谱与星盘折射环 | [🌐 在线预览](https://wallpaper-themes.github.io/kimi-moonlight-prism/) ｜ [总库分支](https://github.com/wallpaper-themes/wallpaper-themes/tree/kimi-moonlight-prism) ｜ [Steam 创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3864941524) |
-| **《普瑞赛斯「永恒的共犯」》** | 轨道晨光 · 双档 60 fps 与纯静态模式 | [作品预览](https://wallpaper-themes.github.io/priestess-eternal-accomplice/) ｜ [总库分支](https://github.com/wallpaper-themes/wallpaper-themes/tree/priestess-eternal-accomplice) ｜ [Steam 创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3867612411) |
+## 作品导航
 
-> 私有总库与 Release 附件需登录 **`OriginJinMu`** 账号后访问；进入各作品分支即可查看完整历史记录与历次发布文件。
+| 作品 | 网页底图 | 完整工程 | 工坊 | 私有版本 |
+|---|---|---|---|---|
+| [星月夜](https://wallpaper-themes.github.io/starry-moonlit-night/) · [轻量](https://wallpaper-themes.github.io/starry-moonlit-night/?preset=light&fps=120&motion=poster&sim=1) | 1920×1080 | 4K 静帧与 WebGL，另有 1440p60 视频 | [3866284223](https://steamcommunity.com/sharedfiles/filedetails/?id=3866284223) | [v2.2](https://github.com/wallpaper-themes/wallpaper-themes/releases/tag/starry-moonlit-night-v2.2) · [源码](https://github.com/wallpaper-themes/wallpaper-themes/tree/starry-moonlit-night) |
+| [时变 · 三主题液态玻璃](https://wallpaper-themes.github.io/tri-theme/index.html?webpreview=1) · [轻量](https://wallpaper-themes.github.io/tri-theme/index.html?webpreview=1&preset=light&fps=120) | 1440p / 4K | 两段 1440p 视频，30 / 60 帧，夜间 4K 静帧 | [3866343147](https://steamcommunity.com/sharedfiles/filedetails/?id=3866343147) | [v1.2](https://github.com/wallpaper-themes/wallpaper-themes/releases/tag/wallpaper-tri-time-liquid-glass-v1.2) · [源码](https://github.com/wallpaper-themes/wallpaper-themes/tree/wallpaper-tri-time-liquid-glass) |
+| [白花十四行诗](https://wallpaper-themes.github.io/miku-whiteart/) · [轻量](https://wallpaper-themes.github.io/miku-whiteart/?preset=light&fps=120) | 3840×2160 | 5 张 4K 色调图，实时渐变 | [3866335627](https://steamcommunity.com/sharedfiles/filedetails/?id=3866335627) | [v1.3](https://github.com/wallpaper-themes/wallpaper-themes/releases/tag/wallpaper-miku-whiteart-time-v1.3) · [源码](https://github.com/wallpaper-themes/wallpaper-themes/tree/wallpaper-miku-whiteart-time) |
+| [灰烬礼拜堂](https://wallpaper-themes.github.io/chapel-of-ashes/) · [轻量](https://wallpaper-themes.github.io/chapel-of-ashes/?preset=light&fps=120&motion=static&dove=off&viz=vesper_minimal_dots) | 2560×1440 | 1440p 约 60 帧视频与海报 | [3866308972](https://steamcommunity.com/sharedfiles/filedetails/?id=3866308972) | [v1.6.0](https://github.com/wallpaper-themes/wallpaper-themes/releases/tag/chapel-of-ashes-v1.6.0) · [源码](https://github.com/wallpaper-themes/wallpaper-themes/tree/chapel-of-ashes) |
+| [月蚀圣堂](https://wallpaper-themes.github.io/columbina-starlight-moonriver/) · [画卷](https://wallpaper-themes.github.io/columbina-starlight-moonriver/preview.html) | 3840×2160 | 4K 画卷与 WebGL，另有 1920×1280 视频 | [3866319945](https://steamcommunity.com/sharedfiles/filedetails/?id=3866319945) | [v1.1.0](https://github.com/wallpaper-themes/wallpaper-themes/releases/tag/columbina-starlight-moonriver-v1.1.0) · [源码](https://github.com/wallpaper-themes/wallpaper-themes/tree/columbina-starlight-moonriver) |
+| [伊蕾娜 · 无言之屏](https://wallpaper-themes.github.io/elaina-starlight-petals/) · [轻量](https://wallpaper-themes.github.io/elaina-starlight-petals/?preset=light&fps=120) | 1920×1080 | 4K 静帧与 4K60 视频 | [3866436071](https://steamcommunity.com/sharedfiles/filedetails/?id=3866436071) | [v1.2.0](https://github.com/wallpaper-themes/wallpaper-themes/releases/tag/elaina-starlight-petals-v1.2.0) · [源码](https://github.com/wallpaper-themes/wallpaper-themes/tree/elaina-starlight-petals) |
+| [Kimi · 乐之音 琴](https://wallpaper-themes.github.io/kimi-yue-zhi-yin-qin/) · [轻量](https://wallpaper-themes.github.io/kimi-yue-zhi-yin-qin/?preset=light&fps=120) | 1920×1080 | 1080p 静帧与 1080p60 视频 | [3864930230](https://steamcommunity.com/sharedfiles/filedetails/?id=3864930230) | [v1.2.0](https://github.com/wallpaper-themes/wallpaper-themes/releases/tag/kimi-yue-zhi-yin-qin-v1.2.0) · [源码](https://github.com/wallpaper-themes/wallpaper-themes/tree/kimi-yue-zhi-yin-qin) |
+| [Kimi · 月下钢琴曲 · 月与棱镜](https://wallpaper-themes.github.io/kimi-moonlight-prism/) · [轻量](https://wallpaper-themes.github.io/kimi-moonlight-prism/?preset=light&fps=120) | 1920×1080 | 4K 静帧与 4K30 视频 | [3864941524](https://steamcommunity.com/sharedfiles/filedetails/?id=3864941524) | [v1.2.0](https://github.com/wallpaper-themes/wallpaper-themes/releases/tag/kimi-moonlight-prism-v1.2.0) · [源码](https://github.com/wallpaper-themes/wallpaper-themes/tree/kimi-moonlight-prism) |
+| [暗黑童话诗集 · P1](https://wallpaper-themes.github.io/dark-fairy-tale-p1/) · [轻量](https://wallpaper-themes.github.io/dark-fairy-tale-p1/?preset=light&fps=120) | 1920×1080 | 10 张 4K 画面，按需轮映 | — | [v1.2](https://github.com/wallpaper-themes/wallpaper-themes/releases/tag/dark-fairy-tale-p1-v1.2) · [源码](https://github.com/wallpaper-themes/wallpaper-themes/tree/dark-fairy-tale-p1) |
+| [Carbon · Live2D 星空棱镜](https://wallpaper-themes.github.io/live2d-40s-1080p/) · [轻量](https://wallpaper-themes.github.io/live2d-40s-1080p/?preset=light&fps=120) | 1920×1080 | 1080p 封面与 40 秒 1080p30 循环 | — | [v1.2](https://github.com/wallpaper-themes/wallpaper-themes/releases/tag/live2d-40s-1080p-v1.2) · [源码](https://github.com/wallpaper-themes/wallpaper-themes/tree/live2d-40s-1080p) |
+| [普瑞赛斯 · 永恒的共犯](https://wallpaper-themes.github.io/priestess-eternal-accomplice/) | Steam 工坊封面 | 轨道晨光 · 双档 60 帧与纯静态图 | [3867612411](https://steamcommunity.com/sharedfiles/filedetails/?id=3867612411) | [v1.0.0](https://github.com/wallpaper-themes/wallpaper-themes/releases/tag/priestess-eternal-accomplice-v1.0.0) · [源码](https://github.com/wallpaper-themes/wallpaper-themes/tree/priestess-eternal-accomplice) |
+
+## 组织仓库
+
+| 仓库 | 用途 |
+|---|---|
+| [wallpaper-themes.github.io](https://github.com/wallpaper-themes/wallpaper-themes.github.io) | 公开预览站、交互代码和复测脚本 |
+| [wallpaper-themes](https://github.com/wallpaper-themes/wallpaper-themes) | 私有总库的 main 画廊、各作品分支和版本附件 |
+| [.github](https://github.com/wallpaper-themes/.github) | 组织主页及作品导航 |
+
+原来的五个独立公开仓库仅作历史归档。网页预览统一由 [wallpaper-themes.github.io](https://wallpaper-themes.github.io/) 提供。
