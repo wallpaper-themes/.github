@@ -6,9 +6,9 @@
 
 | 仓库 | 可见性 | 用途说明 |
 | :--- | :---: | :--- |
-| [`wallpaper-themes/.github`](https://github.com/wallpaper-themes/.github) | 公开 | **组织主页导航**：展示组织架构与全部 10 款作品的快速入口 |
-| [`wallpaper-themes/wallpaper-themes`](https://github.com/wallpaper-themes/wallpaper-themes) | 私有 | **全作品归档总库**：`main` 主分支展示全部 10 款作品的画廊与内容概要，每款作品独立存放在各自子分支，成片与即用包托管于 Releases |
-| [`wallpaper-themes/wallpaper-themes.github.io`](https://github.com/wallpaper-themes/wallpaper-themes.github.io) | 公开 | **全部 10 款统一在线预览总站**（[立即打开](https://wallpaper-themes.github.io/)）：集中提供所有动态壁纸作品的网页在线互动预览 |
+| [`wallpaper-themes/.github`](https://github.com/wallpaper-themes/.github) | 公开 | **组织主页导航**：展示组织架构与全部 11 款作品的快速入口 |
+| [`wallpaper-themes/wallpaper-themes`](https://github.com/wallpaper-themes/wallpaper-themes) | 私有 | **全作品归档总库**：`main` 主分支展示全部 11 款作品的画廊与内容概要，每款作品独立存放在各自子分支，成片与即用包托管于 Releases |
+| [`wallpaper-themes/wallpaper-themes.github.io`](https://github.com/wallpaper-themes/wallpaper-themes.github.io) | 公开 | **全部 11 款统一在线预览总站**（[立即打开](https://wallpaper-themes.github.io/)）：集中提供所有动态壁纸作品的网页在线互动预览 |
 
 > 整合说明：原先分散的 5 个独立公开子仓库已在统一收拢后归档为只读状态，不再维护或单独提供预览入口；所有在线预览均已统一迁移至 [`https://wallpaper-themes.github.io/`](https://wallpaper-themes.github.io/)。
 
@@ -28,5 +28,6 @@
 | **《伊蕾娜 · 无言之屏》** | 《魔女之旅》灰之魔女伊蕾娜 · 五种动态天气、12 款音频条与 3 张无损静帧 | [🌐 在线预览](https://wallpaper-themes.github.io/elaina-starlight-petals/) ｜ [总库分支](https://github.com/wallpaper-themes/wallpaper-themes/tree/elaina-starlight-petals) ｜ [Steam 创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3866436071) |
 | **《Kimi · 乐之音 琴》** | 暗调录音室抱吉他少女 · 实时天文月相、VU 峰值频谱与黑胶棱镜环 | [🌐 在线预览](https://wallpaper-themes.github.io/kimi-yue-zhi-yin-qin/) ｜ [总库分支](https://github.com/wallpaper-themes/wallpaper-themes/tree/kimi-yue-zhi-yin-qin) ｜ [Steam 创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3864930230) |
 | **《Kimi · 月下钢琴曲丨月与棱镜》** | 月下星空钢琴与三棱镜彩虹 · 实时天文月相、谐波频谱与星盘折射环 | [🌐 在线预览](https://wallpaper-themes.github.io/kimi-moonlight-prism/) ｜ [总库分支](https://github.com/wallpaper-themes/wallpaper-themes/tree/kimi-moonlight-prism) ｜ [Steam 创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3864941524) |
+| **《普瑞赛斯「永恒的共犯」》** | 轨道晨光 · 双档 60 fps 与纯静态模式 | [作品预览](https://wallpaper-themes.github.io/priestess-eternal-accomplice/) ｜ [总库分支](https://github.com/wallpaper-themes/wallpaper-themes/tree/priestess-eternal-accomplice) ｜ [Steam 创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3867612411) |
 
 > 私有总库与 Release 附件需登录 **`OriginJinMu`** 账号后访问；进入各作品分支即可查看完整历史记录与历次发布文件。
